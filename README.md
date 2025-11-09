@@ -2269,6 +2269,12 @@ steps:
 - **Grafana** para dashboards
 - **ELK Stack** para logs centralizados
 
+
+#### 🚪Link de Acesso ao Azure Bards
+- https://dev.azure.com/RM558604/TrackZone/_workitems/recentlyupdated
+
+#### 📹Link do Video dos testes de automação
+- https://youtu.be/qniGY3-X24w
 ---
 
 ## 🏆 Conclusão
