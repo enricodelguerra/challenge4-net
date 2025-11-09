@@ -11,6 +11,12 @@
 
 O **TrackZone API** é uma solução completa de gestão de motos desenvolvida com **.NET 9** e **ASP.NET Core**, implementando as melhores práticas de desenvolvimento empresarial e arquitetura moderna.
 
+#### 🚪Link de Acesso ao Azure Bards
+- https://dev.azure.com/RM558604/TrackZone/_workitems/recentlyupdated
+
+#### 📹Link do Video dos testes de automação
+- https://youtu.be/qniGY3-X24w
+  
 ### 🎯 Funcionalidades Implementadas
 
 #### ✅ **API RESTful Completa** (25 pontos)
@@ -2269,12 +2275,6 @@ steps:
 - **Grafana** para dashboards
 - **ELK Stack** para logs centralizados
 
-
-#### 🚪Link de Acesso ao Azure Bards
-- https://dev.azure.com/RM558604/TrackZone/_workitems/recentlyupdated
-
-#### 📹Link do Video dos testes de automação
-- https://youtu.be/qniGY3-X24w
 ---
 
 ## 🏆 Conclusão
